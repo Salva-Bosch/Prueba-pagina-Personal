@@ -89,12 +89,14 @@ body.no-scroll{overflow:hidden}
 .btn:hover{transform:translateY(-1px); border-color:rgba(233,232,239,.45)}
 .btn.primary{background:linear-gradient(135deg, var(--color-primary), var(--color-primary-700)); border-color:transparent}
 .btn.primary:hover{filter:brightness(1.06)}
+/* Promociona a estilo primary en hover */
+.btn.hover-primary:hover{background:linear-gradient(135deg, var(--color-primary), var(--color-primary-700)); border-color:transparent; filter:brightness(1.06)}
 
 .site-footer{padding:28px 20px; text-align:center; color:var(--color-text-muted); border-top:1px solid rgba(212,175,55,.18)}
 
 /* Secciones genéricas */
 .section{padding:48px 20px}
-.section.section--fill{min-height:calc(100dvh - 160px); display:flex; flex-direction:column; justify-content:center}
+.section.section--fill{min-height:calc(100dvh - 160px); display:flex; flex-direction:column; justify-content:center; align-items:center}
 .section-header{max-width:var(--maxw); margin:0 auto 24px; text-align:center}
 .section-title{margin:0 0 6px; font-size:clamp(24px, 3vw, 34px)}
 .section-desc{margin:0 auto; max-width:70ch; color:var(--color-text-muted)}
@@ -157,7 +159,18 @@ body.no-scroll{overflow:hidden}
 }
 .team-card h2{margin:8px 0 8px; font-size:clamp(18px,2.2vw,22px)}
 .team-card p{margin:0; color:var(--color-text-muted)}
+/* Fondo translúcido para textos en tarjetas de baloncesto */
+.team-card__body{
+  background:rgba(15,15,20,.55);
+  padding:10px 12px;
+  border-radius:10px;
+  display:inline-block;
+}
 .media-img{width:100%; aspect-ratio:16/9; height:auto; border-radius:10px; display:block; box-shadow:0 6px 18px rgba(0,0,0,.25); object-fit:cover}
+/* Variante para mostrar la imagen completa sin recorte (letterboxing) */
+.media-img.media-img--contain{object-fit:contain; background:transparent; box-shadow:none}
+/* Variante para hacer la imagen ligeramente más pequeña */
+.media-img.media-img--sm{width:85%; margin-left:auto; margin-right:auto}
 
 .team-card__head{display:flex; gap:8px; align-items:center; flex-wrap:wrap}
 .badge, .chip{

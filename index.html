@@ -1,46 +1,40 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mi Web Personal</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="CSS/estilos.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio · Salva Bosch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/estilos.css">
+    <script src="JS/main.js" defer></script>
+    
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav">
-      <a href="index.html" class="brand" aria-label="Inicio">SB</a>
-      
-      
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" aria-label="Presentación">
-      <div class="hero-card">
-        <div class="avatar" aria-hidden="true">SB</div>
-        <h1>Hola, soy <span class="highlight">Salva Bosch</span></h1>
-        <p>
-          Estudiante de DAW al que le gusta el diseño elegante y la accesibilidad.
-          En esta web encontrarás mis intereses y proyectos.
-        </p>
-        <div class="cta">
-          <a class="btn primary" href="peliculas.html">Películas favoritas</a>
-          <a class="btn" href="baloncesto.html">Baloncesto</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>© <span id="year"></span> Salva Bosch · Todos los derechos reservados</p>
-  </footer>
-
-  <script src="JS/main.js" defer></script>
+    <header class="site-header">
+        <nav class="nav">
+            <a href="index.html" class="brand" aria-label="Inicio">SB</a>
+            <ul id="menu" class="menu" role="menubar">
+                <li role="none"><a role="menuitem" href="baloncesto.html">Baloncesto</a></li>
+                <li role="none"><a role="menuitem" href="peliculas.html">Películas</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" aria-label="Bienvenida">
+            <div class="hero-card">
+                <div class="avatar">SB</div>
+                <h1>Hola, soy <span class="highlight">Salva Bosch</span></h1>
+                <p>Explora mis intereses: baloncesto, cine etc.</p><p>¡Bienvenido!</p>
+                <div class="cta">
+                    <a class="btn hover-primary" href="sobre-mi.html">Sobre mí</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Salva Bosch · Todos los derechos reservados</p>
+    </footer>
 </body>
 </html>
-
-
